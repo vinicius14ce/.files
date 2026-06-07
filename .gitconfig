@@ -1,0 +1,16 @@
+[user]
+	name = Vinicius
+	email = vinicius@example.com
+
+[core]
+	editor = vim
+	autocrlf = input
+
+[color]
+	ui = auto
+
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
